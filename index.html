@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Seguras</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Gerador de Senhas Seguras</h1>
+        <p>Escolha o tamanho da senha e clique em gerar:</p>
+
+        <input type="number" id="tamanhoSenha" placeholder="Quantidade de caracteres" min="4" max="32">
+        <button id="gerarSenha">Gerar Senha</button>
+
+        <div class="resultado">
+            <p>Senha Gerada:</p>
+            <input type="text" id="senhaGerada" readonly>
+            <button id="copiarSenha">Copiar</button>
+        </div>
+    </div>
+
+    <script src="scripit.js"></script>
+</body>
+
+</html>
